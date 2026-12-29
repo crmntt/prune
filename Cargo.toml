@@ -1,0 +1,26 @@
+[package]
+name = "prune"
+version = "0.4.0"
+description = "Explore disk usage, search files, and review changes before recycling on Windows"
+repository = "https://github.com/crmntt/prune"
+edition = "2024"
+
+[dependencies]
+tao = "0.37"
+wry = "0.57"
+rfd = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "7"
+windows-sys = { version="0.61", features=["Win32_Storage_FileSystem"] }
+
+windows = { version="0.62", features=["Win32_System_Com","Win32_UI_Shell"] }
+
+[build-dependencies]
+winresource = {version="0.1", default-features=false}
+
+[features]
+smoke = []
+
+[profile.release]
+strip = true

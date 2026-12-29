@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Prune</title>
+<style>/*css*/</style>
+</head>
+<body class="start">
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor"><path d="M14 20C11 7 21 3 30 3C30 16 26 20 14 20M11 23C3 23 2 17 2 11C10 11 13 15 11 23"/><path d="M8 29L18 16" stroke="currentColor" stroke-width="3"/></svg>Prune</div>
+  <label class="search"><i data-icon="search"></i><input id="query" placeholder="Search all files and folders…" autocomplete="off" spellcheck="false" aria-label="Search all files and folders"><kbd id="shortcut">Ctrl K</kbd><button id="clearSearch" class="icon" title="Clear search" hidden data-icon="x"></button></label>
+  <div class="relative">
+    <button id="source" title="Choose a drive or a shortcut"><i data-icon="drive"></i>Locations<i data-icon="open"></i></button>
+    <div id="places" class="menu" hidden></div>
+  </div>
+  <button class="primary" id="pick"><i data-icon="folderPlus"></i>Scan folder</button>
+</header>
+<section id="welcome">
+  <div class="intro">
+    <i data-icon="drive"></i>
+    <h1>Choose a location to scan</h1>
+    <p>Explore folder sizes, search files and review what to move to the Recycle Bin.</p>
+    <div id="quick"></div>
+    <button data-action="pick" class="bordered"><i data-icon="folderPlus"></i>Choose another folder</button>
+  </div>
+</section>
+<main>
+  <section class="explorer">
+    <nav>
+      <button id="back" class="icon" title="Go back (Alt + Left)" data-icon="left"></button>
+      <button id="forward" class="icon" title="Go forward (Alt + Right)" data-icon="right"></button>
+      <button id="up" class="icon" title="Parent folder (Alt + Up)" data-icon="up"></button>
+      <div id="crumbs"></div>
+      <button class="icon" title="Rescan (F5)" data-icon="refresh" id="refresh"></button>
+      <button class="bordered" id="showDiff" hidden title="Show cleanup diff (Ctrl+B)" aria-controls="diff"><i data-icon="diff"></i>Cleanup diff <span id="badge"></span></button>
+    </nav>
+    <div id="overview"></div>
+    <div class="tools">
+      <strong id="sectionTitle">File explorer</strong>
+      <div id="trail" hidden></div>
+      <div class="relative">
+        <button id="filter" class="bordered"></button>
+        <div id="filters" class="menu" hidden></div>
+      </div>
+    </div>
+    <div id="tableHead" class="grid"></div>
+    <div id="results"></div>
+    <div id="pages" hidden></div>
+  </section>
+  <aside id="diff">
+    <div class="diffHead"><i data-icon="diff"></i><strong>Cleanup diff</strong><span id="counter"></span><button id="clear">Clear all</button><button class="icon" id="hideDiff" data-icon="collapse" title="Hide cleanup diff (Ctrl+B)" aria-label="Hide cleanup diff" aria-controls="diff"></button></div>
+    <div id="changes"></div>
+    <div id="summary"></div>
+  </aside>
+</main>
+<footer><span id="status">Ready to scan</span><button id="skipped" hidden></button><span class="spacer"></span><span><i data-icon="shield"></i><span id="safety">Review before moving to Recycle Bin</span></span></footer>
+<dialog id="modal"><div id="content"></div></dialog>
+<script>/*layout*/</script>
+<script>/*js*/</script>
+</body>
+</html>
