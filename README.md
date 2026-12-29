@@ -2,13 +2,17 @@
 
 **Find what's taking up space on Windows. Review every path before moving anything to the Recycle Bin.**
 
+**[Download Prune.exe for Windows x64](https://github.com/crmntt/prune/releases/latest/download/Prune.exe)** · [Release notes and SHA-256 checksum](https://github.com/crmntt/prune/releases/latest)
+
+Double-click the downloaded file and choose a folder or drive. No installer or Rust toolchain is required. Prune uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). This build is unsigned, so Windows may show a publisher warning.
+
 Prune combines a folder-size tree, instant search across a completed scan, and a Git-style cleanup diff. Scan one folder or drive, build a selection across directories, and see how the total would change. Written in Rust with a WebView2 interface.
 
 ![Prune showing nested folders, storage usage by file type and two items selected for cleanup](preview.png)
 
-[Build and run](#build-and-run) · [Explore your files](#explore-your-files) · [Review a cleanup](#review-a-cleanup) · [Keyboard shortcuts](#keyboard-shortcuts)
+[Explore your files](#explore-your-files) · [Review a cleanup](#review-a-cleanup) · [Keyboard shortcuts](#keyboard-shortcuts) · [Build from source](#build-from-source)
 
-## Build and run
+## Build from source
 
 On Windows, install the [Rust MSVC toolchain](https://rustup.rs/), the **Desktop development with C++** workload with a Windows SDK from [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/), and the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). If you already have the runtime, you can use it as is.
 
